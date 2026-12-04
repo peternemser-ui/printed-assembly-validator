@@ -5,7 +5,12 @@
     "tool": "OpenSCAD 2021.01",
     "format": "asciistl",
     "note": "Meshes are pre-rendered on the author's machine and committed. The validator consumes these meshes and this manifest; it does not invoke OpenSCAD. Facet settings are fixed by the source files so an apparent clearance is a measurement rather than a faceting artifact.",
-    "command": "openscad -o <out>.stl --export-format asciistl [-D <param>] <source>.scad"
+    "command": "openscad -o <out>.stl --export-format asciistl [-D <param>] <source>.scad",
+    "facets": {
+      "fn": 16,
+      "note": "Curved surfaces are faceted at $fn=16. The resulting chord error on a 4 mm insert pocket is about 0.038 mm, which is inside the +/-0.2 mm marginal band the validator uses and an order below the clearances that decide a verdict. The setting is declared rather than inherited so an apparent clearance is a measurement and not a faceting artifact.",
+      "command_flag": "-D '$fn=16'"
+    }
   },
   "verdict_values": {
     "assemblable": "Physically printed, fitted and assembled. The validator must pass it. A false 'unbuildable' here is a false alarm.",
@@ -124,7 +129,8 @@
           }
         ],
         "why_no_direction_works": "A 4.5 mm tool must reach a pocket mouth that sits inside a 1.2 mm pinch slot. From +Z the only aperture is the 3.4 mm bolt hole in the upper lip. From -Z the cage deck leaves 2.1 mm. From +/-X and +/-Y the slot itself is 1.2 mm wide. No approach admits the tool, and the obstruction differs by direction, which is why a single clearance number does not describe the fault."
-      }
+      },
+      "in_upload_zip": true
     },
     {
       "id": "c6_base",
@@ -174,7 +180,8 @@
           "obstruction": null,
           "note": "Base sits flat on the bench, cap off. This is the fix for the rev-5 fault."
         }
-      }
+      },
+      "in_upload_zip": true
     },
     {
       "id": "c6_cap",
@@ -215,7 +222,8 @@
         "counterbore_diameter": 6.2,
         "counterbore_source": "C6_CB_D",
         "note": "Cap carries clearance holes and counterbores rather than inserts; it is bolted down onto the base."
-      }
+      },
+      "in_upload_zip": true
     },
     {
       "id": "mag_clamp_25",
@@ -224,7 +232,8 @@
       "params": {},
       "verdict": "assemblable",
       "adjudicated_by": "author, printed and assembled",
-      "reason": "Magnetometer sensor clamp, 25 mm boom. Clamshell with brass heat-set inserts; pockets open on the joint face."
+      "reason": "Magnetometer sensor clamp, 25 mm boom. Clamshell with brass heat-set inserts; pockets open on the joint face.",
+      "in_upload_zip": false
     },
     {
       "id": "mag_clamp_22",
@@ -233,7 +242,8 @@
       "params": {},
       "verdict": "assemblable",
       "adjudicated_by": "author, printed and assembled",
-      "reason": "Magnetometer sensor clamp, 22 mm boom. Same family as the 25 mm part, re-bored."
+      "reason": "Magnetometer sensor clamp, 22 mm boom. Same family as the 25 mm part, re-bored.",
+      "in_upload_zip": false
     },
     {
       "id": "boom_ring_rev6",
@@ -242,7 +252,8 @@
       "params": {},
       "verdict": "assemblable",
       "adjudicated_by": "author, printed and assembled",
-      "reason": "Boom mount ring that bolts through the battery plate's factory vent slots, so no carbon is drilled."
+      "reason": "Boom mount ring that bolts through the battery plate's factory vent slots, so no carbon is drilled.",
+      "in_upload_zip": false
     },
     {
       "id": "tube_clamp_conn",
@@ -251,7 +262,8 @@
       "params": {},
       "verdict": "assemblable",
       "adjudicated_by": "author, printed and assembled",
-      "reason": "Tube-to-tube connector joining the boom sections."
+      "reason": "Tube-to-tube connector joining the boom sections.",
+      "in_upload_zip": false
     },
     {
       "id": "arm_clamp_rev12",
@@ -260,7 +272,8 @@
       "params": {},
       "verdict": "assemblable",
       "adjudicated_by": "author, printed and assembled",
-      "reason": "Arm sensor clamp for the E616P, rev 12 of twelve."
+      "reason": "Arm sensor clamp for the E616P, rev 12 of twelve.",
+      "in_upload_zip": true
     },
     {
       "id": "data_logger_25",
@@ -269,7 +282,8 @@
       "params": {},
       "verdict": "assemblable",
       "adjudicated_by": "author, printed and assembled",
-      "reason": "Data-logger platform for a 25 mm tube."
+      "reason": "Data-logger platform for a 25 mm tube.",
+      "in_upload_zip": false
     },
     {
       "id": "zip_tie_clip",
@@ -278,7 +292,8 @@
       "params": {},
       "verdict": "assemblable",
       "adjudicated_by": "author, printed and assembled",
-      "reason": "Cable-routing clip. Small and simple: a validator that struggles here has a basic fault."
+      "reason": "Cable-routing clip. Small and simple: a validator that struggles here has a basic fault.",
+      "in_upload_zip": true
     },
     {
       "id": "strut_clamp",
@@ -287,7 +302,8 @@
       "params": {},
       "verdict": "assemblable",
       "adjudicated_by": "author, printed and assembled",
-      "reason": "Landing-strut clamp from the M900 build, pinch-clamped to an undrilled round tube."
+      "reason": "Landing-strut clamp from the M900 build, pinch-clamped to an undrilled round tube.",
+      "in_upload_zip": true
     },
     {
       "id": "tube_t_clamp",
@@ -296,7 +312,8 @@
       "params": {},
       "verdict": "assemblable",
       "adjudicated_by": "author, printed and assembled",
-      "reason": "T-clamp joining the cross-boom to a sub-arm."
+      "reason": "T-clamp joining the cross-boom to a sub-arm.",
+      "in_upload_zip": true
     },
     {
       "id": "brace_arm_t_clamp",
@@ -305,7 +322,8 @@
       "params": {},
       "verdict": "assemblable",
       "adjudicated_by": "author, printed and assembled",
-      "reason": "Brace-arm T-clamp from the M900 cross-brace assembly."
+      "reason": "Brace-arm T-clamp from the M900 cross-brace assembly.",
+      "in_upload_zip": true
     },
     {
       "id": "tube_cap_26",
@@ -314,11 +332,13 @@
       "params": {},
       "verdict": "assemblable",
       "adjudicated_by": "author, printed and assembled",
-      "reason": "End cap for a 26 mm tube. Trivial to assemble; included so the corpus has an easy case."
+      "reason": "End cap for a 26 mm tube. Trivial to assemble; included so the corpus has an easy case.",
+      "in_upload_zip": true
     }
   ],
   "planned": {
     "mutations": "Good assemblies are deliberately broken to generate further unassemblable cases with known verdicts: rotate an insert pocket to face a wall, shrink a clearance below tool diameter, move a bolt head under an overhang, extend a lip across an access corridor, reverse a split plane. Mutation magnitude is swept so the verdict boundary can be located.",
     "scoring": "Every assemblable part must pass with zero false alarms; every unassemblable case must be caught; mutation verdicts must flip at the true tool-fit threshold; and every proposed fix must pass when the validator is re-run on the fixed geometry."
-  }
+  },
+  "upload_note": "All 14 parts are in the repository. The uploaded .zip carries 9 of them - the adjudicated rev-5/rev-6 trio plus six smaller known-good parts - so the archive stays small enough to scan. The five omitted are larger known-good parts: boom_ring_rev6, data_logger_25, mag_clamp_22, mag_clamp_25, tube_clamp_conn."
 }
