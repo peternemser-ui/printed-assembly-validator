@@ -1,0 +1,93 @@
+{
+  "_about": "Optimal PETG print settings for the ARRIS M900 drone parts (magnetometer clamp mount, data-logger platform + saddle). Target: Bambu Lab A2L, treated as A1-class (256 x 256 x 256, 0.4 mm nozzle). These are REFERENCE values to enter in Bambu Studio's Printer / Filament / Process tabs -- Bambu splits settings across three profile types, so this single file is documentation, not a one-click import. Ask if you want importable .json profiles instead.",
+  "_date": "2026-06-27",
+
+  "printer": {
+    "model": "Bambu Lab A2L (verify: assumed A1-class, 256 x 256 mm bed, 0.4 mm nozzle)",
+    "nozzle_diameter_mm": 0.4,
+    "build_plate": "Textured PEI",
+    "_note_plate": "Use the TEXTURED PEI plate for PETG, never smooth/high-temp PEI. PETG fuses to smooth PEI and can rip chunks out of the plate."
+  },
+
+  "filament_PETG": {
+    "nozzle_temp_C": 245,
+    "nozzle_temp_first_layer_C": 245,
+    "bed_temp_C": 70,
+    "bed_temp_first_layer_C": 70,
+    "part_cooling_fan_pct": 40,
+    "first_layer_fan_pct": 0,
+    "overhang_fan_pct": 60,
+    "flow_ratio": 0.95,
+    "_note_strength": "Keep the fan LOW (30-50%). These are load-bearing flight parts; weak cooling = strong layer bonding. 0% fan on layer 1 for adhesion.",
+    "_note_bed": "Bed 70 C (not 80) deliberately reduces PETG over-bonding to the plate. Bump to 80 only if a part still lifts at the corners.",
+    "_note_flow": "0.95 is a safe PETG starting point -- run a flow calibration for best surface."
+  },
+
+  "first_layer_adhesion": {
+    "PETG_release_strategy": "Apply a thin layer of glue stick to the textured plate as a RELEASE agent (not for grip). It stops PETG from welding to the plate, protecting both the plate and the part's bottom face.",
+    "first_layer_height_mm": 0.20,
+    "first_layer_line_width_mm": 0.50,
+    "first_layer_speed_mm_s": 30,
+    "z_offset_note": "If the first layer is over-squished and hard to release, raise Z offset +0.02 to +0.04 mm.",
+    "_meaning_check": "Covers all 3 readings of 'prevent first-layer adhesion to the models': (1) glue-as-release so PETG does not bond too hard to the plate; (2) brim_object_gap so the brim peels off the part; (3) support gaps so supports peel off the part. See bed_adhesion and supports sections."
+  },
+
+  "quality": {
+    "layer_height_mm": 0.20,
+    "line_width_mm": 0.42,
+    "_note": "0.20 mm = best strength/surface balance. 0.24 mm is fine to match the SCAD spec and save ~15% time."
+  },
+
+  "strength": {
+    "wall_loops": 4,
+    "top_shell_layers": 5,
+    "bottom_shell_layers": 4,
+    "sparse_infill_density_pct": 35,
+    "sparse_infill_pattern": "gyroid",
+    "infill_wall_overlap_pct": 25,
+    "seam_position": "aligned",
+    "_note": "4 walls + 35% gyroid is the strength-to-weight sweet spot for the clamps. For the magnetometer pinch-clamp socket, bump to 5 walls or 50% infill if it flexes under the bolt load."
+  },
+
+  "bed_adhesion": {
+    "brim_type": "outer_only",
+    "brim_width_mm": 5,
+    "brim_object_gap_mm": 0.10,
+    "skirt_loops": 1,
+    "_note_warp": "The clamp mount (~263 mm) and platform (~185 mm) are long and thin -> brim prevents corner lift. Place them DIAGONALLY on the 256 mm bed.",
+    "_note_release": "brim_object_gap 0.10 mm lets the brim snap off the part cleanly without scarring the surface -- this is the 'first layer not stuck to the model' part."
+  },
+
+  "supports": {
+    "enable": true,
+    "style": "tree(organic)",
+    "threshold_angle_deg": 30,
+    "on_build_plate_only": false,
+    "top_z_distance_mm": 0.20,
+    "bottom_z_distance_mm": 0.20,
+    "interface_layers": 0,
+    "interface_spacing_mm": 0.5,
+    "_note_release": "0.20 mm top gap + 0 interface layers = supports peel off the model cleanly (no fused first layer of support on the part).",
+    "_note_parts": "data-logger-platform-22 needs supports UNDER the plate field (print inverted). The clamp mount and saddle are largely self-supporting -- ears, bolt holes, and the closed socket bridge fine."
+  },
+
+  "speed": {
+    "first_layer_speed_mm_s": 30,
+    "outer_wall_speed_mm_s": 120,
+    "inner_wall_speed_mm_s": 200,
+    "sparse_infill_speed_mm_s": 200,
+    "_note": "PETG likes 40-120 mm/s; slow first layer + outer walls for adhesion and clamp surface quality."
+  },
+
+  "magnetic_hygiene": {
+    "allowed_filament": "Plain PETG, nylon (PA), or CARBON-FIBER PETG/nylon -- carbon is non-ferrous and safe near the fluxgate.",
+    "forbidden": "Any iron/steel-filled 'metal' or magnetic filament; steel/zinc hardware near the sensor.",
+    "_note": "The slicer cannot enforce this -- it is a filament + hardware choice. Keep everything ferrous away from the magnetometer."
+  },
+
+  "_per_part": {
+    "magnetometer_mount_clamp_AI": "Lay flat (socket flat foot + cradle on bed), DIAGONAL on the bed (~263 mm). 5 mm brim. Light tree supports only where flagged.",
+    "data-logger-platform-22_AI": "Print INVERTED (retaining rim down), tree supports under the plate field, 5 mm brim.",
+    "data-logger-saddle-22_AI": "Split face (Z=0) DOWN on the bed, NO supports, 5 mm brim."
+  }
+}

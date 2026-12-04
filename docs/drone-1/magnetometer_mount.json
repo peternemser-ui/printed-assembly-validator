@@ -1,0 +1,40 @@
+{
+    "parameterSets": {
+        "design default values": {
+            "$fn": "96",
+            "BRAND_DEPTH": "1",
+            "BRAND_FONT": "Helvetica",
+            "BRAND_SIZE": "6",
+            "BRAND_TEXT": "AuPt Industries",
+            "CELL_COLS": "19",
+            "CELL_ROWS": "2",
+            "CELL_R_MAX": "4.6",
+            "CELL_R_MIN": "2.4",
+            "CELL_SP_X": "11",
+            "CELL_SP_Z": "9.5",
+            "CELL_Z_BASE": "10",
+            "CRADLE_L": "160",
+            "CRADLE_T": "5",
+            "CRADLE_W": "40",
+            "PART": "mount",
+            "PLUG_CHAMFER": "4",
+            "PLUG_FIT": "0.4",
+            "PLUG_LEN": "200",
+            "RIB_TIP_H": "5",
+            "RIB_W": "4",
+            "SENSOR_BOLT_D": "4.5",
+            "SENSOR_BOLT_HEAD_D": "8",
+            "SENSOR_BOLT_HEAD_H": "3",
+            "SENSOR_H": "32",
+            "SENSOR_HOLE_DX": "50",
+            "SENSOR_HOLE_OFFSET": "25",
+            "SENSOR_L": "146",
+            "SENSOR_W": "32",
+            "SHOULDER_T": "45",
+            "TUBE_ID": "20",
+            "TUBE_OD": "22",
+            "e": "0.01"
+        }
+    },
+    "fileFormatVersion": "1"
+}
