@@ -216,7 +216,7 @@
 //         BRACE:  +X aircraft FORWARD, +Y aircraft RIGHT, +Z UP.
 //         (Note: battery_cradle.scad and the other payload parts in
 //         this project use +X right / +Y forward.  Different frame -
-//         do not copy coordinates between files without rotating.)
+//         coordinates must be rotated before reuse between files.)
 //         Global origin = centre of the M900 upper plate, on its TOP
 //         surface.  z = 0 is the plate top face.
 //
