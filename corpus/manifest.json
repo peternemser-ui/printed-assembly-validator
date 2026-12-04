@@ -12,7 +12,7 @@
     "unassemblable": "Proven impossible to assemble, with the reason recorded at the time. The validator must catch it.",
     "unknown": "Rendered but not yet adjudicated. Not scored."
   },
-  "fastener_features_status": "Hand-authored for the adjudicated oracle pair below. For the remaining parts these are emitted by instrumented SCAD modules during session 2; the field is omitted rather than guessed, so an absent entry is an absence and not a claim.",
+  "fastener_features_status": "Structured features are authored for the adjudicated rev-5/rev-6 pair, from the named parameters in the source file, so the solver has real input on day one. Values carry their source parameter name. Mouth coordinates are given where the source fixes them and marked 'to_confirm' where they are derived through geometry the source does not state directly; confirming them is part of the mesh-based pocket detection in session 1. For the other twelve parts the field is omitted rather than guessed - an absent entry is an absence, not a claim. Features for those are generated on the author's machine when the corpus is rendered, and separately recovered from the mesh by the detector, so the solver never depends on hand authoring.",
   "parts": [
     {
       "id": "c6_mount_rev5",
@@ -38,7 +38,93 @@
         "tool_required_mm": "heat-set tip diameter, greater than 3.4",
         "note": "The defect is intrinsic to 'insert pocket faces a pinch slot'. A validator that reports only a tight clearance, rather than that no direction works, has not found the real fault."
       },
-      "source_of_truth": "docs/drone-2/parts/tail stabalizer and battery pack/README.md, section 'WHY IT IS NOW TWO PARTS - the rev 5 flaw'"
+      "source_of_truth": "docs/drone-2/parts/tail stabalizer and battery pack/README.md, section 'WHY IT IS NOW TWO PARTS - the rev 5 flaw'",
+      "fastener_features": {
+        "units": "mm",
+        "frame": "part-local, +Z up, origin at tube axis; see docs/drone-1/CLAUDE.md for the convention",
+        "insert": {
+          "type": "M3 brass heat-set",
+          "pocket_diameter": 4.0,
+          "source_param": "INSERT_D",
+          "pocket_depth": 6.2,
+          "pocket_depth_source": "INS_POCKET = INS_L + 0.5",
+          "insert_length": 5.7,
+          "insert_length_source": "INS_L",
+          "tool_diameter": 4.5,
+          "tool_note": "A heat-set tip for an M3 insert must exceed the 4.0 mm insert outer diameter to seat it; 4.5 mm is the shoulder diameter of the tip in use. The binding fact is that it exceeds 3.4 mm."
+        },
+        "bolt": {
+          "type": "M3 socket head",
+          "clearance_hole": 3.4,
+          "clearance_source": "CB_BOLT_D / TAB_HOLE_D",
+          "head_diameter": 6.0,
+          "head_source": "CB_HEAD_D",
+          "head_depth": 5.0,
+          "head_depth_source": "CB_HEAD_H"
+        },
+        "pinch_slot": {
+          "width": 1.2,
+          "source_param": "C6_SLOT_W",
+          "opens_toward": "-X",
+          "at": "bore axis height",
+          "bolt_axis": "Z"
+        },
+        "cage_deck_thickness": 4.0,
+        "cage_deck_source": "CAGE_DECK",
+        "pockets": [
+          {
+            "id": "insert_lower_lip_xp",
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "axis_note": "pocket bored along +Z, matching the vertical bolt axis",
+            "mouth": {
+              "x": 21.45,
+              "y": 0.0,
+              "z": "to_confirm",
+              "x_source": "C6_BOLT_X = C6_OUTER_R + C6_BOLT_DX",
+              "z_note": "lower-lip top face, inside the pinch slot"
+            },
+            "opens_into": "pinch_slot",
+            "obstruction_above": {
+              "feature": "upper_lip",
+              "aperture_diameter": 3.4,
+              "aperture_source": "CB_BOLT_D"
+            },
+            "obstruction_below": {
+              "feature": "cage_deck",
+              "clearance": 2.1,
+              "clearance_source": "measured at adjudication, recorded in the part README"
+            }
+          },
+          {
+            "id": "insert_lower_lip_xm",
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "mouth": {
+              "x": -21.45,
+              "y": 0.0,
+              "z": "to_confirm",
+              "x_source": "C6_BOLT_X_REV5 = -(C6_OUTER_R + C6_BOLT_DX)"
+            },
+            "opens_into": "pinch_slot",
+            "obstruction_above": {
+              "feature": "upper_lip",
+              "aperture_diameter": 3.4
+            },
+            "obstruction_below": {
+              "feature": "cage_deck",
+              "clearance": 2.1
+            }
+          }
+        ],
+        "why_no_direction_works": "A 4.5 mm tool must reach a pocket mouth that sits inside a 1.2 mm pinch slot. From +Z the only aperture is the 3.4 mm bolt hole in the upper lip. From -Z the cage deck leaves 2.1 mm. From +/-X and +/-Y the slot itself is 1.2 mm wide. No approach admits the tool, and the obstruction differs by direction, which is why a single clearance number does not describe the fault."
+      }
     },
     {
       "id": "c6_base",
@@ -53,7 +139,42 @@
       "adjudicated_by": "author, printed and assembled",
       "reason": "The rev-5 fix. Splitting the clamp at the tube axis puts all four insert pockets in the base's joint face, opening straight up with the cap off. Heat-set with the base flat on the bench.",
       "pairs_with": "c6_cap",
-      "note": "This and c6_mount_rev5 are the same clamp before and after the fix, so they are the sharpest pair in the corpus: a validator that cannot separate them is not working."
+      "note": "This and c6_mount_rev5 are the same clamp before and after the fix, so they are the sharpest pair in the corpus: a validator that cannot separate them is not working.",
+      "fastener_features": {
+        "units": "mm",
+        "frame": "part-local, +Z up, origin at tube axis; see docs/drone-1/CLAUDE.md for the convention",
+        "insert": {
+          "type": "M3 brass heat-set",
+          "pocket_diameter": 4.0,
+          "source_param": "INSERT_D",
+          "pocket_depth": 6.2,
+          "pocket_depth_source": "INS_POCKET = INS_L + 0.5",
+          "insert_length": 5.7,
+          "insert_length_source": "INS_L",
+          "tool_diameter": 4.5,
+          "tool_note": "A heat-set tip for an M3 insert must exceed the 4.0 mm insert outer diameter to seat it; 4.5 mm is the shoulder diameter of the tip in use. The binding fact is that it exceeds 3.4 mm."
+        },
+        "bolt": {
+          "type": "M3 socket head",
+          "clearance_hole": 3.4,
+          "clearance_source": "CB_BOLT_D / TAB_HOLE_D",
+          "head_diameter": 6.0,
+          "head_source": "CB_HEAD_D",
+          "head_depth": 5.0,
+          "head_depth_source": "CB_HEAD_H"
+        },
+        "pocket_count": 4,
+        "pockets_note": "All four pockets sit in the joint face created by splitting the clamp at the tube axis, bored along +Z and opening to free space with the cap removed. Mouth coordinates to_confirm by the session-1 detector; the adjudicated fact is that the approach half-space above each mouth is unobstructed.",
+        "approach": {
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "obstruction": null,
+          "note": "Base sits flat on the bench, cap off. This is the fix for the rev-5 fault."
+        }
+      }
     },
     {
       "id": "c6_cap",
@@ -67,7 +188,34 @@
       "verdict": "assemblable",
       "adjudicated_by": "author, printed and assembled",
       "reason": "The upper half of the rev-6 split. Its bore is a self-supporting arch springing off the bed, so it prints without a horizontal bore crown.",
-      "pairs_with": "c6_base"
+      "pairs_with": "c6_base",
+      "fastener_features": {
+        "units": "mm",
+        "frame": "part-local, +Z up, origin at tube axis; see docs/drone-1/CLAUDE.md for the convention",
+        "insert": {
+          "type": "M3 brass heat-set",
+          "pocket_diameter": 4.0,
+          "source_param": "INSERT_D",
+          "pocket_depth": 6.2,
+          "pocket_depth_source": "INS_POCKET = INS_L + 0.5",
+          "insert_length": 5.7,
+          "insert_length_source": "INS_L",
+          "tool_diameter": 4.5,
+          "tool_note": "A heat-set tip for an M3 insert must exceed the 4.0 mm insert outer diameter to seat it; 4.5 mm is the shoulder diameter of the tip in use. The binding fact is that it exceeds 3.4 mm."
+        },
+        "bolt": {
+          "type": "M3 socket head",
+          "clearance_hole": 3.4,
+          "clearance_source": "CB_BOLT_D / TAB_HOLE_D",
+          "head_diameter": 6.0,
+          "head_source": "CB_HEAD_D",
+          "head_depth": 5.0,
+          "head_depth_source": "CB_HEAD_H"
+        },
+        "counterbore_diameter": 6.2,
+        "counterbore_source": "C6_CB_D",
+        "note": "Cap carries clearance holes and counterbores rather than inserts; it is bolted down onto the base."
+      }
     },
     {
       "id": "mag_clamp_25",

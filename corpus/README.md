@@ -36,9 +36,16 @@ false-alarm oracle. Every one must pass.
 
 ## What is deliberately absent
 
-`manifest.json` carries hand-authored fastener features **only for the adjudicated pair**. For the
-other parts the field is omitted rather than guessed — those are emitted by instrumented SCAD modules
-during session 2, and an absent entry should read as an absence, not as a claim.
+`manifest.json` carries structured fastener features **only for the adjudicated pair** — pocket
+diameter, depth, axis, tool diameter, bolt clearance, and the obstruction in each approach direction,
+each tagged with the source parameter it came from. Where the source does not fix a coordinate
+directly it is marked `to_confirm` rather than invented.
+
+For the other twelve parts the field is omitted rather than guessed; an absent entry is an absence,
+not a claim. **Recovering those features from the mesh is session-1 work** — detecting cylindrical
+pockets and their axes from triangles, and telling an insert pocket from a bolt clearance hole. The
+hand-authored pair is what that detector gets scored against, which is also why the solver must never
+depend on hand annotation to work.
 
 ## Why there are not more unassemblable cases
 

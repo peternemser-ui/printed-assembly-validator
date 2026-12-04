@@ -88,8 +88,12 @@ is precisely why tool access is the binding constraint and why rev 5 failed the 
 
 1. **Corpus and harness** — the built assemblies with recorded verdicts, and a runner that scores the
    validator against them.
-2. **Geometry extraction** — parts, fasteners, insert pockets and their axes recovered from the SCAD
-   sources rather than hand-annotated.
+2. **Geometry extraction from the mesh** — detect cylindrical pockets, their axes, diameters and
+   depths directly from the committed meshes, rather than trusting hand annotation. This is a real
+   sub-problem, not plumbing: a pocket is a cylindrical void whose axis has to be recovered from
+   triangles, and distinguishing an insert pocket from a bolt clearance hole or a lightening cut is
+   the whole job. The hand-authored features for the adjudicated pair exist so the solver has input
+   on day one and so the detector has something to be scored against.
 3. **Tool-access solver** — swept-volume reachability per fastener over candidate approach vectors,
    reporting the blocking geometry when none exists.
 4. **Assembly-order search** — does any valid sequence exist, and if not, which pair of parts makes it
