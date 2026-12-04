@@ -1,6 +1,8 @@
 __pycache__/
 *.pyc
+# STLs are gitignored EXCEPT the pre-rendered corpus below
 *.stl
+!corpus/mesh/*.stl
 *.3mf
 *.gcode
 build/

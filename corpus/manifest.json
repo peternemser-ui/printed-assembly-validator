@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "description": "Ground-truth corpus for the assembly validator. Each entry pairs a pre-rendered mesh with the verdict the physical part earned on the bench.",
+  "render": {
+    "tool": "OpenSCAD 2021.01",
+    "format": "asciistl",
+    "note": "Meshes are pre-rendered on the author's machine and committed. The validator consumes these meshes and this manifest; it does not invoke OpenSCAD. Facet settings are fixed by the source files so an apparent clearance is a measurement rather than a faceting artifact.",
+    "command": "openscad -o <out>.stl --export-format asciistl [-D <param>] <source>.scad"
+  },
+  "verdict_values": {
+    "assemblable": "Physically printed, fitted and assembled. The validator must pass it. A false 'unbuildable' here is a false alarm.",
+    "unassemblable": "Proven impossible to assemble, with the reason recorded at the time. The validator must catch it.",
+    "unknown": "Rendered but not yet adjudicated. Not scored."
+  },
+  "fastener_features_status": "Hand-authored for the adjudicated oracle pair below. For the remaining parts these are emitted by instrumented SCAD modules during session 2; the field is omitted rather than guessed, so an absent entry is an absence and not a claim.",
+  "parts": [
+    {
+      "id": "c6_mount_rev5",
+      "mesh": "mesh/c6_mount_rev5.stl",
+      "source": "scad/drone-2/parts/tail stabalizer and battery pack/tail_fin_concepts_AI.scad",
+      "params": {
+        "CONCEPT": 6,
+        "PART": "mount_rev5"
+      },
+      "rev": 5,
+      "verdict": "unassemblable",
+      "adjudicated_by": "author, at the bench, 2026-10",
+      "reason": "Single-piece side-split collar. A 1.2 mm pinch slot runs out of the bore to -X at axis height, with two vertical M3 bolts and brass heat-set inserts in the lower lip. Each insert pocket's mouth faces into the pinch slot: from above it is covered by the upper lip, which offers only a 3.4 mm bolt hole; from below the cage deck sits 2.1 mm under the lip. No approach direction admits a heat-set tool.",
+      "expected_finding": {
+        "blocked_features": [
+          "insert_pocket_lower_lip"
+        ],
+        "obstructions": [
+          "upper_lip",
+          "cage_deck"
+        ],
+        "clearance_available_mm": 3.4,
+        "tool_required_mm": "heat-set tip diameter, greater than 3.4",
+        "note": "The defect is intrinsic to 'insert pocket faces a pinch slot'. A validator that reports only a tight clearance, rather than that no direction works, has not found the real fault."
+      },
+      "source_of_truth": "docs/drone-2/parts/tail stabalizer and battery pack/README.md, section 'WHY IT IS NOW TWO PARTS - the rev 5 flaw'"
+    },
+    {
+      "id": "c6_base",
+      "mesh": "mesh/c6_base.stl",
+      "source": "scad/drone-2/parts/tail stabalizer and battery pack/tail_fin_concepts_AI.scad",
+      "params": {
+        "CONCEPT": 6,
+        "PART": "base"
+      },
+      "rev": 6,
+      "verdict": "assemblable",
+      "adjudicated_by": "author, printed and assembled",
+      "reason": "The rev-5 fix. Splitting the clamp at the tube axis puts all four insert pockets in the base's joint face, opening straight up with the cap off. Heat-set with the base flat on the bench.",
+      "pairs_with": "c6_cap",
+      "note": "This and c6_mount_rev5 are the same clamp before and after the fix, so they are the sharpest pair in the corpus: a validator that cannot separate them is not working."
+    },
+    {
+      "id": "c6_cap",
+      "mesh": "mesh/c6_cap.stl",
+      "source": "scad/drone-2/parts/tail stabalizer and battery pack/tail_fin_concepts_AI.scad",
+      "params": {
+        "CONCEPT": 6,
+        "PART": "cap"
+      },
+      "rev": 6,
+      "verdict": "assemblable",
+      "adjudicated_by": "author, printed and assembled",
+      "reason": "The upper half of the rev-6 split. Its bore is a self-supporting arch springing off the bed, so it prints without a horizontal bore crown.",
+      "pairs_with": "c6_base"
+    },
+    {
+      "id": "mag_clamp_25",
+      "mesh": "mesh/mag_clamp_25.stl",
+      "source": "scad/drone-2/parts/magnetometer_mount_clamp_25_AI.scad",
+      "params": {},
+      "verdict": "assemblable",
+      "adjudicated_by": "author, printed and assembled",
+      "reason": "Magnetometer sensor clamp, 25 mm boom. Clamshell with brass heat-set inserts; pockets open on the joint face."
+    },
+    {
+      "id": "mag_clamp_22",
+      "mesh": "mesh/mag_clamp_22.stl",
+      "source": "scad/drone-2/parts/magnetometer_mount_clamp_22_AI.scad",
+      "params": {},
+      "verdict": "assemblable",
+      "adjudicated_by": "author, printed and assembled",
+      "reason": "Magnetometer sensor clamp, 22 mm boom. Same family as the 25 mm part, re-bored."
+    },
+    {
+      "id": "boom_ring_rev6",
+      "mesh": "mesh/boom_ring_rev6.stl",
+      "source": "scad/drone-2/parts/battery mounting plate - transverse tube connector/mag_boom_mount_ring_rev6.scad",
+      "params": {},
+      "verdict": "assemblable",
+      "adjudicated_by": "author, printed and assembled",
+      "reason": "Boom mount ring that bolts through the battery plate's factory vent slots, so no carbon is drilled."
+    },
+    {
+      "id": "tube_clamp_conn",
+      "mesh": "mesh/tube_clamp_conn.stl",
+      "source": "scad/drone-2/parts/boom connector -/tube_clamp_connector_AI.scad",
+      "params": {},
+      "verdict": "assemblable",
+      "adjudicated_by": "author, printed and assembled",
+      "reason": "Tube-to-tube connector joining the boom sections."
+    },
+    {
+      "id": "arm_clamp_rev12",
+      "mesh": "mesh/arm_clamp_rev12.stl",
+      "source": "scad/drone-2/parts/arm sensor clamps/EFT_E616_arm_clamp_rev12.scad",
+      "params": {},
+      "verdict": "assemblable",
+      "adjudicated_by": "author, printed and assembled",
+      "reason": "Arm sensor clamp for the E616P, rev 12 of twelve."
+    },
+    {
+      "id": "data_logger_25",
+      "mesh": "mesh/data_logger_25.stl",
+      "source": "scad/drone-2/parts/data-recorder-assemby/data-logger-platform-25_AI.scad",
+      "params": {},
+      "verdict": "assemblable",
+      "adjudicated_by": "author, printed and assembled",
+      "reason": "Data-logger platform for a 25 mm tube."
+    },
+    {
+      "id": "zip_tie_clip",
+      "mesh": "mesh/zip_tie_clip.stl",
+      "source": "scad/drone-2/parts/wire zip tie clip/wire_zip_tie_clip_top_plus4mm.scad",
+      "params": {},
+      "verdict": "assemblable",
+      "adjudicated_by": "author, printed and assembled",
+      "reason": "Cable-routing clip. Small and simple: a validator that struggles here has a basic fault."
+    },
+    {
+      "id": "strut_clamp",
+      "mesh": "mesh/strut_clamp.stl",
+      "source": "scad/drone-1/strut_clamp.scad",
+      "params": {},
+      "verdict": "assemblable",
+      "adjudicated_by": "author, printed and assembled",
+      "reason": "Landing-strut clamp from the M900 build, pinch-clamped to an undrilled round tube."
+    },
+    {
+      "id": "tube_t_clamp",
+      "mesh": "mesh/tube_t_clamp.stl",
+      "source": "scad/drone-1/tube_t_clamp.scad",
+      "params": {},
+      "verdict": "assemblable",
+      "adjudicated_by": "author, printed and assembled",
+      "reason": "T-clamp joining the cross-boom to a sub-arm."
+    },
+    {
+      "id": "brace_arm_t_clamp",
+      "mesh": "mesh/brace_arm_t_clamp.stl",
+      "source": "scad/drone-1/brace_arm_t_clamp.scad",
+      "params": {},
+      "verdict": "assemblable",
+      "adjudicated_by": "author, printed and assembled",
+      "reason": "Brace-arm T-clamp from the M900 cross-brace assembly."
+    },
+    {
+      "id": "tube_cap_26",
+      "mesh": "mesh/tube_cap_26.stl",
+      "source": "scad/drone-1/tube_cap_26.scad",
+      "params": {},
+      "verdict": "assemblable",
+      "adjudicated_by": "author, printed and assembled",
+      "reason": "End cap for a 26 mm tube. Trivial to assemble; included so the corpus has an easy case."
+    }
+  ],
+  "planned": {
+    "mutations": "Good assemblies are deliberately broken to generate further unassemblable cases with known verdicts: rotate an insert pocket to face a wall, shrink a clearance below tool diameter, move a bolt head under an overhang, extend a lip across an access corridor, reverse a split plane. Mutation magnitude is swept so the verdict boundary can be located.",
+    "scoring": "Every assemblable part must pass with zero false alarms; every unassemblable case must be caught; mutation verdicts must flip at the true tool-fit threshold; and every proposed fix must pass when the validator is re-run on the fixed geometry."
+  }
+}
