@@ -134,7 +134,7 @@
 //           the old M4 sleeve bolts -- accepted trade for single-size
 //           hardware across the part (user decision, rev 3).
 //
-// Peter Freedman - rev 3 - 2026-07-12
+// AuPt Industries LLC - rev 3 - 2026-07-12
 // =====================================================================
 
 

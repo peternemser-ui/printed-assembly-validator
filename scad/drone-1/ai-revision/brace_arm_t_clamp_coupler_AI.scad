@@ -56,7 +56,7 @@
 // COORDS  +X along cross-brace, +Y along sub-arm, +Z up.
 //         Origin at the butt joint / cross-brace tube centre.
 //
-// Peter Freedman / AuPt Industries - rev 2-AI - 2026-07-03
+// AuPt Industries LLC - rev 2-AI - 2026-07-03
 // =====================================================================
 
 

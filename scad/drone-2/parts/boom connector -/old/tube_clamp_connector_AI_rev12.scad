@@ -484,7 +484,7 @@ include <voronoi_cells_cyl.scad>   // auto-generated voronoi cells (x, theta) fo
 //   BUY: 8 x M4 x 20 nylon/PA66 SHCS + 8 x M4 nylon hex nuts per clamp.
 //   NO STEEL, NO ZINC.
 //
-// Peter Freedman / AuPt Industries - rev 12 - 2026-10-02
+// AuPt Industries LLC - rev 12 - 2026-10-02
 // =====================================================================
 
 

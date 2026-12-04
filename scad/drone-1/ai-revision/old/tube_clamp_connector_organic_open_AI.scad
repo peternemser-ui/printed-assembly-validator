@@ -87,7 +87,7 @@ include <voronoi_cells_cyl_open.scad>   // dense RANDOM voronoi, HIGH open-area 
 //   ~6-7.5 mm of thread engagement in the insert across the 2 mm SEAM_GAP.
 //   Assembly preview switched mirror() -> rotate() to match the real fit.
 //
-// Peter Freedman / AuPt Industries - ORGANIC-OPEN series rev 2 - 2026-07-03
+// AuPt Industries LLC - ORGANIC-OPEN series rev 2 - 2026-07-03
 // =====================================================================
 
 

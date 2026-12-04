@@ -220,7 +220,7 @@
 //         Global origin = centre of the M900 upper plate, on its TOP
 //         surface.  z = 0 is the plate top face.
 //
-// Peter Freedman - rev 12 - 2026-08-17
+// AuPt Industries LLC - rev 12 - 2026-08-17
 // =====================================================================
 
 

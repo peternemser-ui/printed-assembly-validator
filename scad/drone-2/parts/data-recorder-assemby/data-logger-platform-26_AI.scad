@@ -129,7 +129,7 @@
 // COORDS  +X drone right, +Y drone forward (along tube), +Z up.
 //         Z = 0 at the tube axis.  Plate above, collar slot + ears below.
 //
-// Peter Freedman / AuPt Industries - 26 mm rev 3 - 2026-10-26
+// AuPt Industries LLC - 26 mm rev 3 - 2026-10-26
 //   rev 3: BATTERY BAY REMOVED — rev 2's plate growth reverted.  Plate is
 //   130 x 185 again (was 145.7 x 229.45), i.e. the tray is now sized around
 //   the 92.5 x 149 logger bolt pattern and the collar footprint, nothing more.

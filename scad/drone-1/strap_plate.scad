@@ -35,7 +35,7 @@
 //         battery).  +Y is strap travel direction (= cradle's X axis).
 //         X separates the two tunnels (= cradle's Y axis).
 //
-// Peter Freedman - rev 3 - 2026-04-26
+// AuPt Industries LLC - rev 3 - 2026-04-26
 // =====================================================================
 
 

@@ -103,7 +103,7 @@
 //   does not block the bore (it is collar wall outside the bore radius), so the bore
 //   sightline stays clear while the back of the slit is closed for stiffness.  A new
 //   UPPER_SLIT_BACK_BREAKOUT knob (default 0) reopens the back if ever wanted.
-// Peter Freedman - rev 36 - 2026-06-20
+// AuPt Industries LLC - rev 36 - 2026-06-20
 // =====================================================================
 
 

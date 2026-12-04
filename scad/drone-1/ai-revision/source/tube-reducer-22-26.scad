@@ -18,7 +18,7 @@
 //         Z = 44 is the top face of the stop ring / base of small spigot.
 //         Z = 84 is the tip of the small spigot.
 //
-// Peter Freedman - rev 1 - 2026-05-26
+// AuPt Industries LLC - rev 1 - 2026-05-26
 // =====================================================================
 
 

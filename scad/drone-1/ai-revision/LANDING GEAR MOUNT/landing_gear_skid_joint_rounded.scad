@@ -145,7 +145,7 @@
 //            rounded body; depth runs 1.2-1.4 mm across the gently
 //            sloped hull face).
 //
-// Peter Freedman - rev 7 - 2026-07-09
+// AuPt Industries LLC - rev 7 - 2026-07-09
 // =====================================================================
 
 

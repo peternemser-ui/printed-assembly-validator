@@ -17,7 +17,7 @@
 # Output is a 1:1 plan-view EPS in the same format make_fin_eps.py writes, so it goes straight
 # into Illustrator or into make_fin_3mf_from_eps.py.
 #
-# Peter Freedman - rev 1 - 2026-10-27
+# AuPt Industries LLC - rev 1 - 2026-10-27
 # =====================================================================
 
 import os, sys

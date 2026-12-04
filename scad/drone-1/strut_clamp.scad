@@ -33,7 +33,7 @@
 //        the round tube footprint is square (26 x 26) vs the previous
 //        rectangle (26 x 24).
 //
-// Peter Freedman - rev 2 - 2026-05-22
+// AuPt Industries LLC - rev 2 - 2026-05-22
 // =====================================================================
 
 

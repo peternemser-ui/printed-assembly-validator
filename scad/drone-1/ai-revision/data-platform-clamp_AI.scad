@@ -106,7 +106,7 @@
 // COORDS  +X drone right, +Y drone forward (along tube), +Z up.
 //         Z = 0 at the tube horizontal midplane / clamp split plane.
 //
-// Peter Freedman / AuPt Industries - rev 3-AI - 2026-07-29
+// AuPt Industries LLC - rev 3-AI - 2026-07-29
 // =====================================================================
 
 

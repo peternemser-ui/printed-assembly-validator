@@ -211,7 +211,7 @@
 //   provides a wrap-around surface there.  No flat face exists anywhere
 //   on this part for the house 6-7 mm two-line block.
 //
-// Peter Freedman - rev 1 - 2026-07-12
+// AuPt Industries LLC - rev 1 - 2026-07-12
 // =====================================================================
 
 

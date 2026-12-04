@@ -47,7 +47,7 @@
 //
 // COORDS  Plate in XY, +Z up toward the drone.  Legs attach +Z, cord exits -Z.
 //
-// Peter Freedman / AuPt Industries - MAGBIRD gather rev 1-AI - 2026-06-30
+// AuPt Industries LLC - MAGBIRD gather rev 1-AI - 2026-06-30
 // =====================================================================
 include <magbird_common_AI.scad>
 

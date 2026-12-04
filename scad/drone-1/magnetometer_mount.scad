@@ -95,7 +95,7 @@
 //         turn.  CABLE_SLOPE_OFFSET = 25 mm default.  Vertical
 //         segment kept below the bore for clean through-cut.
 //
-// Peter Freedman - rev 15 - 2026-05-26
+// AuPt Industries LLC - rev 15 - 2026-05-26
 // =====================================================================
 
 

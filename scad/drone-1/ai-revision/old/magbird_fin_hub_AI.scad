@@ -27,7 +27,7 @@
 //   forward (SOCKET_X) and the barrel extended aft, so the clamp ear + bolt live
 //   on a BARE aft stretch with nothing flanking them - clear access from the open
 //   tail end.  Assemble clamp-first, fins last; to re-tighten with fins on, the
-//   two lower fins pop off (2 bolts each).  Peter Freedman / AuPt.
+//   two lower fins pop off (2 bolts each).  AuPt Industries LLC / AuPt.
 // =====================================================================
 include <magbird_common_AI.scad>
 

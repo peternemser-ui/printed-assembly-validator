@@ -23,7 +23,7 @@
 // COORDS  +X drone right, +Y drone forward (along tube), +Z up.
 //         Z = 0 at tube horizontal midplane.
 //
-// Peter Freedman / AuPt Industries - rev 3-AI - 2026-05-27
+// AuPt Industries LLC - rev 3-AI - 2026-05-27
 // =====================================================================
 
 

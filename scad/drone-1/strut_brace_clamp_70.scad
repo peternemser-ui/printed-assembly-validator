@@ -24,7 +24,7 @@
 // COORDS  +X along cross-brace, +Y out through seam, +Z up.
 //         Origin at tube-axis intersection.
 //
-// Peter Freedman - rev 4 - 2026-05-26
+// AuPt Industries LLC - rev 4 - 2026-05-26
 // =====================================================================
 
 

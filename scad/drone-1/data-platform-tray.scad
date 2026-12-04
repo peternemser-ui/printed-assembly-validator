@@ -19,7 +19,7 @@
 // COORDS  +X drone right, +Y drone forward (along tube axis), +Z up.
 //         Z = 0 at tray bottom face (sits on clamp pad tops).
 //
-// Peter Freedman - rev 1 - 2026-05-26
+// AuPt Industries LLC - rev 1 - 2026-05-26
 // =====================================================================
 
 

@@ -15,7 +15,7 @@
 //   slivers - CGAL reported 4 volumes).  The base is now SOLID-walled for the
 //   socket depth so the square pocket truly grips the sensor, and NOSE_BASE is
 //   sized to fully contain the square socket (no breached corners at the rim).
-//   Peter Freedman / AuPt Industries.
+//   AuPt Industries LLC.
 // =====================================================================
 include <magbird_common_AI.scad>
 

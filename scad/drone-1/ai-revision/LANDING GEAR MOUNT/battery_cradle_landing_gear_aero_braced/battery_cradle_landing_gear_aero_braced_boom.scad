@@ -14,7 +14,7 @@
 //
 // COORDS  +X drone right, +Y drone forward, +Z up toward the plate.
 //
-// Peter Freedman - rev 2 - 2026-08-01
+// AuPt Industries LLC - rev 2 - 2026-08-01
 //
 // =====================================================================
 // rev 2 (user request, marked up on a slicer screenshot):  ONE BOOM, THE
@@ -623,7 +623,7 @@
 //           hygiene, whole airframe).  Pinch clamps: 8x M4 nylon bolt +
 //           captive M4 nylon nut, unchanged.
 //
-// Peter Freedman - boom rev 1 - 2026-07-30
+// AuPt Industries LLC - boom rev 1 - 2026-07-30
 // =====================================================================
 //
 // ---- inherited rev 7 header follows, unchanged ----------------------
@@ -825,7 +825,7 @@
 //           _rounded variant) still carry STRUT_ANGLE = 60 -- they must
 //           be bumped to 65 to match this file before printing a set.
 //
-// Peter Freedman - rev 7 - 2026-07-19
+// AuPt Industries LLC - rev 7 - 2026-07-19
 // =====================================================================
 
 

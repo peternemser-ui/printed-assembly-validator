@@ -45,7 +45,7 @@ def project_settings(colours, filaments, infill='25%', pattern='gyroid'):
     return g
 
 
-def write(dst, title, parts, filaments=None, designer='Peter Freedman / AuPt Industries'):
+def write(dst, title, parts, filaments=None, designer='AuPt Industries LLC'):
     """parts: [(name, verts (N,3), faces (M,3), '#RRGGBB'), ...]  ->  part i prints with filament slot i+1.
     filaments: one (settings_id, filament_id, type) per part; default = PETG-CF for part 1, PETG for the rest."""
     n = len(parts); OID = n + 1

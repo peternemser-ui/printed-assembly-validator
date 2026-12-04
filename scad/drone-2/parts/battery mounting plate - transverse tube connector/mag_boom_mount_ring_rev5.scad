@@ -72,7 +72,7 @@
 // COORDS  +X drone right, +Y drone forward (tube axis), +Z up.
 //         Z = 0 at the battery plate UNDERSIDE.  Modelled as-installed.
 //
-// Peter Freedman - rev 5 - 2026-10-23  (26 mm tube, bore 27.1 -> 26.5)
+// AuPt Industries LLC - rev 5 - 2026-10-23  (26 mm tube, bore 27.1 -> 26.5)
 // =====================================================================
 
 

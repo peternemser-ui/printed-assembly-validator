@@ -23,7 +23,7 @@
 //         Z = 84 is the top face (tip of the second spigot).
 //         Midplane / stop-ring centre at Z = 42.
 //
-// Peter Freedman - rev 5 - 2026-05-31
+// AuPt Industries LLC - rev 5 - 2026-05-31
 // =====================================================================
 
 

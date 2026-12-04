@@ -28,7 +28,7 @@
 //   trapped on the far face.  New NYLON_HEAD_* params.  Defaults keep the yoke's
 //   two-bolt full-length clamp unchanged.
 //
-// Peter Freedman / AuPt Industries - MAGBIRD common rev 4-AI - 2026-06-30
+// AuPt Industries LLC - MAGBIRD common rev 4-AI - 2026-06-30
 // =====================================================================
 
 

@@ -28,7 +28,7 @@
 //         Strut bore axis: X=0, Y=0, runs along Z.
 //         Socket arm bore axis: X=0, Z=SOCKET_Z_CENTRE, runs along Y.
 //
-// Peter Freedman - rev 1 - 2026-05-25
+// AuPt Industries LLC - rev 1 - 2026-05-25
 // =====================================================================
 
 

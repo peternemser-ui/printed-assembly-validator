@@ -66,7 +66,7 @@ include <voronoi_cells_cyl_organic.scad>   // dense RANDOM voronoi field (poisso
 //   Branding OFF by default (BRAND_ENABLE) - engraving breaks up over cells.
 //   Set VORONOI=false for the plain rev-1 solid clamp.
 //
-// Peter Freedman / AuPt Industries - ORGANIC series rev 1 - 2026-06-25
+// AuPt Industries LLC - ORGANIC series rev 1 - 2026-06-25
 // =====================================================================
 
 

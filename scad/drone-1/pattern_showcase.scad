@@ -24,7 +24,7 @@
 // Once chosen, the corresponding variant_<X>() module is what
 // gets ported into magnetometer_mount.scad as voronoi_cutouts().
 //
-// Peter Freedman - 2026-05-23
+// AuPt Industries LLC - 2026-05-23
 // =====================================================================
 
 

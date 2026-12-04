@@ -600,7 +600,7 @@ include <voronoi_cells_cyl.scad>   // auto-generated voronoi cells (x, theta) fo
 //   (M5 x 20 acceptable, trim proud ends).  A 4 mm hex key.
 //   NO STEEL, NO ZINC.
 //
-// Peter Freedman / AuPt Industries - rev 13 - 2026-10-02
+// AuPt Industries LLC - rev 13 - 2026-10-02
 // =====================================================================
 
 

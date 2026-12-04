@@ -24,7 +24,7 @@
 // COORDS  +X drone right, +Y drone forward, +Z up.
 //         Z=0 at the bed face (large-spigot end / cross-brace end).
 //
-// Peter Freedman / AuPt Industries - rev 1 - 2026-06-09
+// AuPt Industries LLC - rev 1 - 2026-06-09
 // =====================================================================
 
 

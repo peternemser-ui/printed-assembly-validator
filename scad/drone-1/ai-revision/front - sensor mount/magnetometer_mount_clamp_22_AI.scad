@@ -113,7 +113,7 @@
 //              X = 0; cradle outer edge at X = TOTAL_LEN.
 //         +Y = perpendicular.  +Z = up; Z = 0 is build plate.
 //
-// Peter Freedman / AuPt Industries - rev 23-AI - 2026-08-12
+// AuPt Industries LLC - rev 23-AI - 2026-08-12
 // =====================================================================
 
 

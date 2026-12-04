@@ -198,7 +198,7 @@
 //      only, explicitly flagged as historically ~40% optimistic on this
 //      project.
 //
-// Peter Freedman - rev 1 - 2026-07-12
+// AuPt Industries LLC - rev 1 - 2026-07-12
 // =====================================================================
 
 

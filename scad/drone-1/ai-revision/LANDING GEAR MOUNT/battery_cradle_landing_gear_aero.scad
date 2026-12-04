@@ -198,7 +198,7 @@
 //           _rounded variant) still carry STRUT_ANGLE = 60 -- they must
 //           be bumped to 65 to match this file before printing a set.
 //
-// Peter Freedman - rev 7 - 2026-07-19
+// AuPt Industries LLC - rev 7 - 2026-07-19
 // =====================================================================
 
 

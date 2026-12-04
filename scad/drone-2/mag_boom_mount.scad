@@ -38,7 +38,7 @@
 //         Z = 0 at the battery plate UNDERSIDE.  Model is as-installed;
 //         PART exports are pre-rotated for printing.
 //
-// Peter Freedman - rev 1 - 2026-09-14
+// AuPt Industries LLC - rev 1 - 2026-09-14
 // =====================================================================
 
 

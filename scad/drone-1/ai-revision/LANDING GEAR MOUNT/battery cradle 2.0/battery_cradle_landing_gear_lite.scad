@@ -1375,7 +1375,7 @@
 //           check is outside this file's scope but should happen before
 //           this part flies.
 //
-// Peter Freedman - LITE rev 4 (forked from rev 11) - 2026-08-10
+// AuPt Industries LLC - LITE rev 4 (forked from rev 11) - 2026-08-10
 // =====================================================================
 
 

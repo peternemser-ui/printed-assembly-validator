@@ -30,7 +30,7 @@ ok// =====================================================================
 // COORDS  +X drone right, +Y drone forward, +Z toward plate.
 //         Z = 0 is the plate's bottom face.  Platform lives at Z < 0.
 //
-// Peter Freedman - rev 10 - 2026-04-26
+// AuPt Industries LLC - rev 10 - 2026-04-26
 // =====================================================================
 
 

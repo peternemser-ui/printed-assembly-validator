@@ -59,7 +59,7 @@ include <radar_voronoi_cells.scad>   // AUTO-GENERATED Voronoi cell polygons (X,
 //
 // Voronoi field: radar_voronoi_cells.scad (regenerate with gen_voronoi.py).
 //
-// Peter Freedman / AuPt Industries - rev 4 - 2026-06-29
+// AuPt Industries LLC - rev 4 - 2026-06-29
 // =====================================================================
 
 

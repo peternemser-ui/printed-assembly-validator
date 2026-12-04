@@ -102,6 +102,12 @@ is precisely why tool access is the binding constraint and why rev 5 failed the 
 Nothing here involves AI, security, biology, real personal data or a live system. It is geometry,
 printed plastic and a bench.
 
+## Ownership
+
+AuPt Industries LLC is my own company. Every part here was designed, printed and fitted by me for my
+own airframes. No employer, client, partner or third party has any claim on these designs or this
+code, and none of it is under an NDA.
+
 ## Licence
 
 MIT — see `LICENSE`. Build outputs (STL, 3MF), vendor datasheets and photographs are not included;

@@ -26,7 +26,7 @@
 //           saddle tie-down slots to clamp platform to struts.
 //           All non-PETG material is CF / nylon / zip tie — zero ferrous.
 //
-// Peter Freedman - rev 1 - 2026-05-25
+// AuPt Industries LLC - rev 1 - 2026-05-25
 // =====================================================================
 
 

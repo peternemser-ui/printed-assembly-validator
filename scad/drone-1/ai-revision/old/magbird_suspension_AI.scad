@@ -58,7 +58,7 @@
 // COORDS  +X = aft along the spine (X=0 = sensor nose in assembly).
 //         +Y = starboard.  +Z = up.
 //
-// Peter Freedman / AuPt Industries - MAGBIRD rev 1-AI - 2026-06-30
+// AuPt Industries LLC - MAGBIRD rev 1-AI - 2026-06-30
 // =====================================================================
 
 

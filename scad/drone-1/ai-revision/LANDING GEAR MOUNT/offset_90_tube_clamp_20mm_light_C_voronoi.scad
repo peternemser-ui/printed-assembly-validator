@@ -110,7 +110,7 @@ include <voronoi_cells.scad>   // auto-generated Voronoi cell polygons (X,Z)
 //   28/26 -> 25/25 mm, web window 9.75 -> 13 mm.  Bore walls unchanged (2.2 mm).  A single
 //   central bolt clamps the collar mid-span; end grip is lighter than a two-bolt clamp -
 //   fine for the 20 mm sub-arm, note for high-vibration use.  BoM: 2x M3x10 + 2x M3x5.
-// Peter Freedman - rev 37 - 2026-06-20
+// AuPt Industries LLC - rev 37 - 2026-06-20
 // =====================================================================
 
 

@@ -101,6 +101,6 @@ for cp in cells:
     L.append("  polygon([%s]);"%(", ".join("[%.3f,%.3f]"%(p[0],p[1]) for p in cp)))
 L.append("}")
 out="\n".join(L)+"\n"
-dst=r"F:\Dropbox\Client Desktop 2026\Peter Freedman\drone\3d printer parts\ai-revision\radar_voronoi_cells.scad"
+dst=r"F:\Dropbox\Client Desktop 2026\AuPt Industries LLC\drone\3d printer parts\ai-revision\radar_voronoi_cells.scad"
 open(dst,"w").write(out)
 print("wrote",len(cells),"cells")

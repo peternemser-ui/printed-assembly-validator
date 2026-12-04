@@ -13,7 +13,7 @@
 #   Metadata/model_settings.config    <part id=N> -> extruder N   <- this is what paints them
 #   Metadata/project_settings.config  printer / process / filament presets, one slot per colour
 #
-# Peter Freedman - rev 1 - 2026-10-27
+# AuPt Industries LLC - rev 1 - 2026-10-27
 # =====================================================================
 
 import math, os, uuid, zipfile
@@ -99,7 +99,7 @@ def write(dst, parts, title=None, date='2026-10-27', centre=True, rotate='auto')
          ' <metadata name="BambuStudio:3mfVersion">1</metadata>\n',
          ' <metadata name="CreationDate">%s</metadata>\n' % date,
          ' <metadata name="ModificationDate">%s</metadata>\n' % date,
-         ' <metadata name="Designer">Peter Freedman / AuPt Industries</metadata>\n',
+         ' <metadata name="Designer">AuPt Industries LLC</metadata>\n',
          ' <metadata name="Title">%s</metadata>\n' % title,
          ' <resources>\n']
     for i, p in enumerate(parts):

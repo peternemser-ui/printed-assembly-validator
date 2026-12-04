@@ -315,7 +315,7 @@
 // rev 26: (no change — rev 25 was the last committed revision before this session)
 // rev 27: Added upper_side_gap_filler() helper module to fill side gaps between upper collar
 //         and central web on both left/right sides (image #84 red circles).
-// Peter Freedman - rev 27 - 2026-06-15
+// AuPt Industries LLC - rev 27 - 2026-06-15
 // =====================================================================
 
 

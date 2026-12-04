@@ -30,7 +30,7 @@
 // COORDS  +X along cross-brace, +Y along sub-arm, +Z up.
 //         Origin at cross-brace tube centre.
 //
-// Peter Freedman / AuPt Industries - rev 5-M3 - 2026-06-15
+// AuPt Industries LLC - rev 5-M3 - 2026-06-15
 // =====================================================================
 
 

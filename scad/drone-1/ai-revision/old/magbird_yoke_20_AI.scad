@@ -16,7 +16,7 @@
 // TUNE   PYLON_H sets bridle height; EYE_ID for your cord+thimble.  Clamp
 //        conventions are in magbird_common_AI.scad.
 //
-// Peter Freedman / AuPt Industries - MAGBIRD yoke 20 mm rev 1-AI - 2026-06-30
+// AuPt Industries LLC - MAGBIRD yoke 20 mm rev 1-AI - 2026-06-30
 // =====================================================================
 include <magbird_common_AI.scad>
 

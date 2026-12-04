@@ -18,7 +18,7 @@
 // COORDS  +X drone right, +Y drone forward, +Z up.
 //         Tube 1 axis = X (main sleeve).  Tube 2 axis = Z (side saddle).
 //
-// Peter Freedman - rev 1 - 2026-07-13
+// AuPt Industries LLC - rev 1 - 2026-07-13
 // =====================================================================
 
 /* [What to show] */

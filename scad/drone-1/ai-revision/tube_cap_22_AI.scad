@@ -19,7 +19,7 @@
 // COORDS  +Z = outward from tube end (dome tip direction).
 //         Z = 0 at tube end face (plug/dome junction).
 //
-// Peter Freedman / AuPt Industries - rev 1-AI - 2026-06-26
+// AuPt Industries LLC - rev 1-AI - 2026-06-26
 // =====================================================================
 
 

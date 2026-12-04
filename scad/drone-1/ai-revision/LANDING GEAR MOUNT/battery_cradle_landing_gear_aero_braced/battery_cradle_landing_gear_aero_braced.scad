@@ -427,7 +427,7 @@
 //           hygiene, whole airframe).  Pinch clamps: 8x M4 nylon bolt +
 //           captive M4 nylon nut, unchanged.
 //
-// Peter Freedman - rev 7 - 2026-07-30
+// AuPt Industries LLC - rev 7 - 2026-07-30
 // =====================================================================
 //
 // ---- inherited rev 7 header follows, unchanged ----------------------
@@ -629,7 +629,7 @@
 //           _rounded variant) still carry STRUT_ANGLE = 60 -- they must
 //           be bumped to 65 to match this file before printing a set.
 //
-// Peter Freedman - rev 7 - 2026-07-19
+// AuPt Industries LLC - rev 7 - 2026-07-19
 // =====================================================================
 
 

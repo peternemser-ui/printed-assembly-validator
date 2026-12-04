@@ -369,7 +369,7 @@ include <voronoi_cells_cyl.scad>   // auto-generated voronoi cells (x, theta) fo
 //   BUILD ENVELOPE: 200.8 x 16.9 x 57.8 mm per half, seam face down.  Lays
 //   along X on the A2L's 330 x 320 bed with both halves on one plate.
 //
-// Peter Freedman / AuPt Industries - rev 11 - 2026-10-01
+// AuPt Industries LLC - rev 11 - 2026-10-01
 // =====================================================================
 
 

@@ -380,7 +380,7 @@
 //         station on the boom axis).  Leg frame: Z up the strut, +X
 //         toward the brace, origin at the clamp centre (the leg node).
 //
-// Peter Freedman - AFT SET rev A3 - 2026-10-26  (branched from rev 12)
+// AuPt Industries LLC - AFT SET rev A3 - 2026-10-26  (branched from rev 12)
 // =====================================================================
 
 

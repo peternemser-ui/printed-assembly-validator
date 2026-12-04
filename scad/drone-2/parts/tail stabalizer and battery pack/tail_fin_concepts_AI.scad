@@ -124,7 +124,7 @@
 //   SHOW_ASSEMBLY = true renders concept CONCEPT with its blades in place
 //   (preview only, not for export).
 //
-// Peter Freedman / AuPt Industries - rev 1 - 2026-08-17
+// AuPt Industries LLC - rev 1 - 2026-08-17
 // rev 2 - 2026-08-17 - concept 1 socket takes M3 BRASS heat-set inserts
 //         (+X wall thickened 4 -> 7.5 mm, insert pockets replace the nylon
 //         nut traps; bolts unchanged M3 x 16).  Only c1 STL re-exported.

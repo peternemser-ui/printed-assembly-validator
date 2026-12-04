@@ -69,7 +69,7 @@
 //   restored AuPt Industries branding on lower collar +Y face (aerospace lightweight
 //   sizing: 4.2 mm text, 0.7 mm deep).
 //
-// Peter Freedman - rev 33 - 2026-06-15
+// AuPt Industries LLC - rev 33 - 2026-06-15
 // =====================================================================
 
 

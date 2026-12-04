@@ -86,7 +86,7 @@
 //         -SOCKET_ANGLE form was coincidentally identical, at other angles
 //         it inverted the convention).
 //
-// Peter Freedman - rev 4 - 2026-07-09
+// AuPt Industries LLC - rev 4 - 2026-07-09
 // =====================================================================
 
 

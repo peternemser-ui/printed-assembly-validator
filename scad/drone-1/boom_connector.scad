@@ -28,7 +28,7 @@
 //         Origin at body centre; Z = 0 is the body midplane (both bore
 //         centrelines are at Z = 0).
 //
-// Peter Freedman - rev 1 - 2026-05-25
+// AuPt Industries LLC - rev 1 - 2026-05-25
 // =====================================================================
 
 

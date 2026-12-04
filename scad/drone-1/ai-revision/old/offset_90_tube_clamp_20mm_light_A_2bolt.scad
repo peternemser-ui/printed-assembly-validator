@@ -179,7 +179,7 @@
 //   keep ≥2 mm wall around the Ø8 counterbore; the smaller Ø6 M3 counterbore now leaves an
 //   even larger wall margin, so the grown ears are kept as-is (pure strength/margin gain,
 //   no geometry rework needed).
-// Peter Freedman - rev 42 - 2026-07-19
+// AuPt Industries LLC - rev 42 - 2026-07-19
 // =====================================================================
 
 

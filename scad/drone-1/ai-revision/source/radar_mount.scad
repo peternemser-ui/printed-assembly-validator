@@ -32,7 +32,7 @@
 // COORDS  +X drone right, +Y drone forward (along tube axis), +Z up.
 //         Z = 0 at tube horizontal midplane (clamshell split plane).
 //
-// Peter Freedman - rev 3 - 2026-05-27
+// AuPt Industries LLC - rev 3 - 2026-05-27
 // =====================================================================
 
 

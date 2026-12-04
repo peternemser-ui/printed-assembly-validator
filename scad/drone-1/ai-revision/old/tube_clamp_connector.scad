@@ -37,7 +37,7 @@
 //
 // COORDS  +X drone right, +Y drone forward, +Z up. Split + lugs on +X.
 //
-// Peter Freedman - rev 2 - 2026-06-29
+// AuPt Industries LLC - rev 2 - 2026-06-29
 // =====================================================================
 
 /* [Output] */

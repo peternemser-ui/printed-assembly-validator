@@ -82,7 +82,7 @@
 //        its waist window shrinks 1 mm in height; both are correct.
 //        Exports: pinch_20_22.stl and pinch_20_26.stl.
 //
-// Peter Freedman - rev 6 - 2026-07-30
+// AuPt Industries LLC - rev 6 - 2026-07-30
 // =====================================================================
 
 

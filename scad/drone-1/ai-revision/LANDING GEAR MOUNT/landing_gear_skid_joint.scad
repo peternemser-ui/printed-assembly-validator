@@ -71,7 +71,7 @@
 //        rev 4 (user request); set-screw boss overhang note added to
 //        PRINT block.
 //
-// Peter Freedman - rev 2 - 2026-07-09
+// AuPt Industries LLC - rev 2 - 2026-07-09
 // =====================================================================
 
 

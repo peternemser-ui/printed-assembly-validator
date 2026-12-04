@@ -17,7 +17,7 @@
 //
 // COORDS  +X drone right, +Y drone forward, +Z up.
 //
-// Peter Freedman / AuPt Industries - rev 2-AI - 2026-06-10
+// AuPt Industries LLC - rev 2-AI - 2026-06-10
 // =====================================================================
 
 

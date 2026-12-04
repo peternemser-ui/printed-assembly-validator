@@ -5,7 +5,7 @@ This folder holds OpenSCAD source and STL output for parts that bolt onto an
 platform. The mission: hang two fluxgate magnetometers, a data logger, and a
 radar altimeter from a **cross brace fitted to the landing struts**.
 
-Author / brand: **Peter Freedman / AuPt Industries**.
+Author / brand: **AuPt Industries LLC** — my own company. These designs and this code are my own work; no employer or client has any claim on them.
 
 ---
 
@@ -50,7 +50,7 @@ Every new SCAD file must follow this skeleton:
 //
 // COORDS  +X drone right, +Y drone forward, +Z up.
 //
-// Peter Freedman - rev N - YYYY-MM-DD
+// AuPt Industries LLC - rev N - YYYY-MM-DD
 // =====================================================================
 
 /* [Section name] */

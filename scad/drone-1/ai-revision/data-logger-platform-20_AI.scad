@@ -124,7 +124,7 @@
 // COORDS  +X drone right, +Y drone forward (along tube), +Z up.
 //         Z = 0 at the tube axis.  Plate above, collar slot + ears below.
 //
-// Peter Freedman / AuPt Industries - 20 mm rev 3 - 2026-07-29
+// AuPt Industries LLC - 20 mm rev 3 - 2026-07-29
 // =====================================================================
 
 

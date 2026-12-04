@@ -6,7 +6,7 @@
 # the Eye of Horus - out of Segoe UI Historic (ships with Windows 10/11) and hands back
 # clean closed outlines: brow, almond eye, pupil, teardrop and spiral tail.
 #
-# Peter Freedman - rev 1 - 2026-10-27
+# AuPt Industries LLC - rev 1 - 2026-10-27
 # =====================================================================
 
 import os
